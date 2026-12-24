@@ -1,0 +1,6 @@
+marketing_project
+__pycache__/
+.ipynb_checkpoints/
+.env
+data/raw/
+*.zip
